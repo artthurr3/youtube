@@ -7,8 +7,8 @@ resposta = pyautogui.confirm("Deseja abrir o YouTube?", buttons=["Sim", "Não"])
 if resposta == "Sim":
     aut.press('win')
     time.sleep(1)
-    aut.write('google chrome')
-    aut.press('enter')
+    # aut.write('google chrome') Digita como se fosse no teclado.
+    # aut.press('enter') Digita como se fosse no teclado.
     time.sleep(2)
     aut.click(x=305, y=70)  # Ajuste x, y conforme sua tela
     time.sleep(1.5)
@@ -26,4 +26,5 @@ if resposta == "Sim":
     aut.click(294,929)
 else:
     aut.alert("Operação cancelada.")
+
 
